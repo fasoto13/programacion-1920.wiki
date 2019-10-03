@@ -1,5 +1,5 @@
 # Conociendo el uso del git 
-
+![](https://github.com/fasoto13/programacion-1920/raw/master/loja%20ciudad.jpg)
 ## Listado de comandos
 1. git clone --> direccion de repositorio
 2. git add . --> añadir 
