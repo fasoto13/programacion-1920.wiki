@@ -1,4 +1,5 @@
-# Conociendo el uso del git
+# Conociendo el uso del git 
+
 ## Listado de comandos
 1. git clone --> direccion de repositorio
 2. git add . --> añadir 
