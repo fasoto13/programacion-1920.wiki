@@ -17,3 +17,7 @@
 5.  Asegurarse de que esta opción este marcada y usar la opción que pone "Install Now"
 
 ![](https://raw.githubusercontent.com/fasoto13/programacion-1920/master/quintopaso.jpg)
+
+6. El proceso de instalación iniciará y tomara algunos minutos.
+
+7. Una vez culminado el proceso de instalación, podemos disfrutar los servicios que brinda Python.
