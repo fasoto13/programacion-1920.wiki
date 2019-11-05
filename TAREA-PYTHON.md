@@ -1,0 +1,1 @@
+Consultar operadores lógicos, relacionales y aritméticos que hay en Python (usar bilbiografía)
