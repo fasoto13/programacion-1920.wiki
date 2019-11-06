@@ -29,3 +29,11 @@ Ejemplo:
 4
 >>> 3 ** 3
 27
+- Operador División: 
+El operador "/" calcula la división entre valores de tipo de datos numéricos y como resultado nos va a presentar como resultado un valor numérico.
+Ejemplo: 
+>>> 8 / 2
+4
+>>> 3.5 / 2
+1.75
+- Operador División entera:
