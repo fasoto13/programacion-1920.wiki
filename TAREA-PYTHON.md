@@ -64,8 +64,8 @@ r = float(3) / 2
 El operador "%" no hace otra cosa que devolver el residuo de la división entre los dos operandos. En el ejemplo, 7 / 2 sería 3, con 1 de resto, luego el residuo es 1.
 
 Ejemplos:
->>> 7 % 2
-1
+
+7 % 2 = 1
 - Orden de precedencia
 El orden de precedencia de ejecución de los operadores aritméticos es:
 - Exponente: **
@@ -73,10 +73,9 @@ El orden de precedencia de ejecución de los operadores aritméticos es:
 - Multiplicación, División, División entera, Módulo: *, /, //, %
 - Suma, Resta: +, -
 Eso quiere decir que se debe usar así:
->>> 2**1/12
-0.16666666666666666
->>>
+
+2**1/12 = 0.16666666666666666
+
 Más igualmente usted puede omitir este orden de precedencia de ejecución de los operadores aritméticos usando paréntesis () anidados entre cada nivel calculo, por ejemplo:
->>> 2**(1/12)
-1.0594630943592953
->>>
+
+2**(1/12) = 1.0594630943592953
