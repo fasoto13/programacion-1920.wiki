@@ -5,7 +5,7 @@ Los valores numéricos son además el resultado de una serie de operadores aritm
 - Operador Suma:
 El operador "+" suma los valores de tipo de datos numéricos.
 Ejemplo:
->>> 6 + 4
+>>> 6 + 4\n
 10 
 >>> 7 + 8 = 
 15
@@ -37,3 +37,33 @@ Ejemplo:
 >>> 3.5 / 2
 1.75
 - Operador División entera:
+El operador "//" el resultado que se devuelve es solo la parte entera de la división.
+Ejemplo:
+>>> 3.5 // 22
+1.0
+>>> 6 // 5
+1
+No obstante hay que tener en cuenta que si utilizamos dos operandos enteros, Python determinará que quiere que la variable resultado también sea un entero, por lo que el resultado de, por ejemplo, 3 / 2 y 3 // 2 sería el mismo: 1.
+Si quisiéramos obtener los decimales necesitaríamos que al menos uno de los operandos fuera un número real, bien indicando los decimales:
+r = 3.0 / 2
+O bien utilizando la función float() para convertir a entero coma flotante o real:
+r = float(3) / 2
+- Operador Módulo:
+El operador "%" no hace otra cosa que devolver el residuo de la división entre los dos operandos. En el ejemplo, 7 / 2 sería 3, con 1 de resto, luego el residuo es 1.
+Ejemplos:
+>>> 7 % 2
+1
+- Orden de precedencia
+El orden de precedencia de ejecución de los operadores aritméticos es:
+- Exponente: **
+- Negación: -
+- Multiplicación, División, División entera, Módulo: *, /, //, %
+- Suma, Resta: +, -
+Eso quiere decir que se debe usar así:
+>>> 2**1/12
+0.16666666666666666
+>>>
+Más igualmente usted puede omitir este orden de precedencia de ejecución de los operadores aritméticos usando paréntesis () anidados entre cada nivel calculo, por ejemplo:
+>>> 2**(1/12)
+1.0594630943592953
+>>>
