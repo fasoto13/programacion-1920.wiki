@@ -3,6 +3,7 @@
 Los valores numéricos son además el resultado de una serie de operadores aritméticos y matemáticos:
 
 - Operador Suma:
+
 El operador "+" suma los valores de tipo de datos numéricos.
 
 Ejemplo:
@@ -12,6 +13,7 @@ Ejemplo:
 7 + 8 = 15
 
 - Operador Resta:
+
 El operador "-" asigna un valor negativo a un tipo de datos numéricos o simplemente realiza una resta de los valores numéricos.
 
 Ejemplo:
@@ -21,6 +23,7 @@ Ejemplo:
 -7 
 
 - Operador Multiplicación:
+
 El operador "*" multiplica los valores de tipo de datos numéricos.
 
 Ejemplo: 
