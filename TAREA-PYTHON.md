@@ -4,41 +4,65 @@ Los valores numéricos son además el resultado de una serie de operadores aritm
 
 - Operador Suma:
 El operador "+" suma los valores de tipo de datos numéricos.
+
 Ejemplo:
+
 6 + 4 = 10 
+
 7 + 8 = 15
 - Operador Resta:
 El operador "-" asigna un valor negativo a un tipo de datos numéricos o simplemente realiza una resta de los valores numéricos.
+
 Ejemplo:
+
 15 - 5 = 10
- -7 
+
+-7 
 - Operador Multiplicación:
 El operador "*" multiplica los valores de tipo de datos numéricos.
+
 Ejemplo: 
+
 2 * 8 = 16
+
 2 * 12 = 24
 - Operador Exponente:
 El operador "**" calcula el exponente entre valores de tipo de datos numéricos.
+
 Ejemplo: 
+
 2 ** 2 = 4
+
 3 ** 3 = 27
 - Operador División: 
 El operador "/" calcula la división entre valores de tipo de datos numéricos y como resultado nos va a presentar como resultado un valor numérico.
+
 Ejemplo: 
+
 8 / 2 = 4
+
 3.5 / 2 = 1.75
 - Operador División entera:
 El operador "//" el resultado que se devuelve es solo la parte entera de la división.
+
 Ejemplo:
+
 3.5 // 22 = 1.0
+
 6 // 5 = 1
-No obstante hay que tener en cuenta que si utilizamos dos operandos enteros, Python determinará que quiere que la variable resultado también sea un entero, por lo que el resultado de, por ejemplo, 3 / 2 y 3 // 2 sería el mismo: 1.
+
+No obstante hay que tener en cuenta que si utilizamos dos operandos enteros, Python determinará que quiere que la variable 
+resultado también sea un entero, por lo que el resultado de, por ejemplo, 3 / 2 y 3 // 2 sería el mismo: 1.
 Si quisiéramos obtener los decimales necesitaríamos que al menos uno de los operandos fuera un número real, bien indicando los decimales:
+
 r = 3.0 / 2
+
 O bien utilizando la función float() para convertir a entero coma flotante o real:
+
 r = float(3) / 2
 - Operador Módulo:
 El operador "%" no hace otra cosa que devolver el residuo de la división entre los dos operandos. En el ejemplo, 7 / 2 sería 3, con 1 de resto, luego el residuo es 1.
+
 Ejemplos:
 >>> 7 % 2
 1
