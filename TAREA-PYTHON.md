@@ -10,6 +10,7 @@ Ejemplo:
 6 + 4 = 10 
 
 7 + 8 = 15
+
 - Operador Resta:
 El operador "-" asigna un valor negativo a un tipo de datos numéricos o simplemente realiza una resta de los valores numéricos.
 
@@ -18,6 +19,7 @@ Ejemplo:
 15 - 5 = 10
 
 -7 
+
 - Operador Multiplicación:
 El operador "*" multiplica los valores de tipo de datos numéricos.
 
@@ -26,6 +28,7 @@ Ejemplo:
 2 * 8 = 16
 
 2 * 12 = 24
+
 - Operador Exponente:
 El operador "**" calcula el exponente entre valores de tipo de datos numéricos.
 
@@ -34,6 +37,7 @@ Ejemplo:
 2 ** 2 = 4
 
 3 ** 3 = 27
+
 - Operador División: 
 El operador "/" calcula la división entre valores de tipo de datos numéricos y como resultado nos va a presentar como resultado un valor numérico.
 
@@ -42,6 +46,7 @@ Ejemplo:
 8 / 2 = 4
 
 3.5 / 2 = 1.75
+
 - Operador División entera:
 El operador "//" el resultado que se devuelve es solo la parte entera de la división.
 
@@ -60,12 +65,14 @@ r = 3.0 / 2
 O bien utilizando la función float() para convertir a entero coma flotante o real:
 
 r = float(3) / 2
+
 - Operador Módulo:
 El operador "%" no hace otra cosa que devolver el residuo de la división entre los dos operandos. En el ejemplo, 7 / 2 sería 3, con 1 de resto, luego el residuo es 1.
 
 Ejemplos:
 
 7 % 2 = 1
+
 - Orden de precedencia
 El orden de precedencia de ejecución de los operadores aritméticos es:
 - Exponente: **
@@ -79,3 +86,76 @@ Eso quiere decir que se debe usar así:
 Más igualmente usted puede omitir este orden de precedencia de ejecución de los operadores aritméticos usando paréntesis () anidados entre cada nivel calculo, por ejemplo:
 
 2**(1/12) = 1.0594630943592953
+
+## Operadores Relacionales:
+
+Los valores booleanos son además el resultado de expresiones que utilizan operadores relacionales (comparaciones entre valores): 
+
+- Operador (==):
+El operador == evalúa que los valores sean iguales para varios tipos de datos.
+
+Ejemplos: 
+
+9 == 8 = False
+
+10 == 10 = True
+
+"Hola" == 5 = False
+
+"Hola" == "Hola" = True
+
+- Operador (!=):
+El operador "!=" evalúa si los valores son distintos.
+
+Ejemplos:
+
+5 != 20 = True
+
+"Comedy" != 10 = True
+
+"Comedy" != "Comedy" = False
+
+- Operador (<):
+El operador "<" evalúa si el valor del lado izquierdo es menor que el valor del lado derecho.
+
+Ejemplos:
+
+80 < 5 = False
+
+50 < 100 = True 
+
+Operador (>):
+El operador ">" evalúa si el valor del lado izquierdo es mayor que el valor del lado derecho.
+
+Ejemplos: 
+
+1000 > 15 = True
+
+5990 > 8651 = False 
+
+- Operador (<=):
+El operador "<=" evalúa si el valor del lado izquierdo es menor o igual que el valor del lado derecho.
+
+Ejemplos: 
+
+5 <= 3 = False
+
+85 <= 100 = True 
+
+500 <= 500 = True
+
+- Operador (>=):
+El operador ">=" evalúa si el valor del lado izquierdo es mayor o igual que el valor del lado derecho. 
+
+Ejemplos: 
+
+10 >= 10 = True
+
+52 >= 5 = True 
+
+3 >= 2 = False
+
+
+
+
+
