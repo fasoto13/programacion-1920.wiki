@@ -158,6 +158,7 @@ Ejemplos:
 500 <= 500 = True
 
 - Operador (>=):
+
 El operador ">=" evalúa si el valor del lado izquierdo es mayor o igual que el valor del lado derecho. 
 
 Ejemplos: 
@@ -167,6 +168,28 @@ Ejemplos:
 52 >= 5 = True 
 
 3 >= 2 = False
+
+### Operadores Lógicos:
+
+Estos son los distintos tipos de operadores con los que puede trabajar con valores booleanos, los llamados operadores lógicos o condicionales:
+
+- Operador (and):
+
+El operador "and" evalúa si el valor del lado izquierdo y el lado derecho se cumple.
+
+Ejemplos: 
+
+True and False = False
+
+- Operador (or):
+
+El operador "or" evalúa si el valor del lado izquierdo o el lado derecho se cumple.
+
+Ejemplos: 
+
+True or False = True
+
+
 
 
 
