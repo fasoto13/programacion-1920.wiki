@@ -33,6 +33,7 @@ Ejemplo:
 2 * 12 = 24
 
 - Operador Exponente:
+
 El operador "**" calcula el exponente entre valores de tipo de datos numéricos.
 
 Ejemplo: 
@@ -42,6 +43,7 @@ Ejemplo:
 3 ** 3 = 27
 
 - Operador División: 
+
 El operador "/" calcula la división entre valores de tipo de datos numéricos y como resultado nos va a presentar como resultado un valor numérico.
 
 Ejemplo: 
@@ -51,6 +53,7 @@ Ejemplo:
 3.5 / 2 = 1.75
 
 - Operador División entera:
+
 El operador "//" el resultado que se devuelve es solo la parte entera de la división.
 
 Ejemplo:
@@ -70,6 +73,7 @@ O bien utilizando la función float() para convertir a entero coma flotante o re
 r = float(3) / 2
 
 - Operador Módulo:
+
 El operador "%" no hace otra cosa que devolver el residuo de la división entre los dos operandos. En el ejemplo, 7 / 2 sería 3, con 1 de resto, luego el residuo es 1.
 
 Ejemplos:
@@ -77,6 +81,7 @@ Ejemplos:
 7 % 2 = 1
 
 - Orden de precedencia
+
 El orden de precedencia de ejecución de los operadores aritméticos es:
 - Exponente: **
 - Negación: -
@@ -95,6 +100,7 @@ Más igualmente usted puede omitir este orden de precedencia de ejecución de lo
 Los valores booleanos son además el resultado de expresiones que utilizan operadores relacionales (comparaciones entre valores): 
 
 - Operador (==):
+
 El operador == evalúa que los valores sean iguales para varios tipos de datos.
 
 Ejemplos: 
@@ -108,6 +114,7 @@ Ejemplos:
 "Hola" == "Hola" = True
 
 - Operador (!=):
+
 El operador "!=" evalúa si los valores son distintos.
 
 Ejemplos:
@@ -119,6 +126,7 @@ Ejemplos:
 "Comedy" != "Comedy" = False
 
 - Operador (<):
+
 El operador "<" evalúa si el valor del lado izquierdo es menor que el valor del lado derecho.
 
 Ejemplos:
@@ -128,6 +136,7 @@ Ejemplos:
 50 < 100 = True 
 
 Operador (>):
+
 El operador ">" evalúa si el valor del lado izquierdo es mayor que el valor del lado derecho.
 
 Ejemplos: 
@@ -137,6 +146,7 @@ Ejemplos:
 5990 > 8651 = False 
 
 - Operador (<=):
+
 El operador "<=" evalúa si el valor del lado izquierdo es menor o igual que el valor del lado derecho.
 
 Ejemplos: 
