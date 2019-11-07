@@ -76,7 +76,7 @@ r = float(3) / 2
 
 El operador "%" no hace otra cosa que devolver el residuo de la división entre los dos operandos. En el ejemplo, 7 / 2 sería 3, con 1 de resto, luego el residuo es 1.
 
-Ejemplos:
+Ejemplo:
 
 7 % 2 = 1
 
@@ -103,7 +103,7 @@ Los valores booleanos son además el resultado de expresiones que utilizan opera
 
 El operador == evalúa que los valores sean iguales para varios tipos de datos.
 
-Ejemplos: 
+Ejemplo: 
 
 9 == 8 = False
 
@@ -117,7 +117,7 @@ Ejemplos:
 
 El operador "!=" evalúa si los valores son distintos.
 
-Ejemplos:
+Ejemplo:
 
 5 != 20 = True
 
@@ -129,7 +129,7 @@ Ejemplos:
 
 El operador "<" evalúa si el valor del lado izquierdo es menor que el valor del lado derecho.
 
-Ejemplos:
+Ejemplo:
 
 80 < 5 = False
 
@@ -139,7 +139,7 @@ Operador (>):
 
 El operador ">" evalúa si el valor del lado izquierdo es mayor que el valor del lado derecho.
 
-Ejemplos: 
+Ejemplo: 
 
 1000 > 15 = True
 
@@ -149,7 +149,7 @@ Ejemplos:
 
 El operador "<=" evalúa si el valor del lado izquierdo es menor o igual que el valor del lado derecho.
 
-Ejemplos: 
+Ejemplo: 
 
 5 <= 3 = False
 
@@ -161,7 +161,7 @@ Ejemplos:
 
 El operador ">=" evalúa si el valor del lado izquierdo es mayor o igual que el valor del lado derecho. 
 
-Ejemplos: 
+Ejemplo: 
 
 10 >= 10 = True
 
@@ -177,7 +177,7 @@ Estos son los distintos tipos de operadores con los que puede trabajar con valor
 
 El operador "and" evalúa si el valor del lado izquierdo y el lado derecho se cumple.
 
-Ejemplos: 
+Ejemplo: 
 
 True and False = False
 
@@ -185,9 +185,30 @@ True and False = False
 
 El operador "or" evalúa si el valor del lado izquierdo o el lado derecho se cumple.
 
-Ejemplos: 
+Ejemplo: 
 
 True or False = True
+
+- Operador (not):
+
+El operador "not" devuelve el valor opuesto la valor booleano.
+
+Ejemplo: 
+
+not True = False
+
+not False = True
+
+Bibliografia:
+
+- Operadores aritméticos. (s.f.). Recuperado 7 noviembre, 2019, de https://entrenamiento-python-basico.readthedocs.io/es/latest/leccion3/operadores_aritmeticos.html
+
+- Operadores relacionales. (s.f.). Recuperado 7 noviembre, 2019, de https://entrenamiento-python-basico.readthedocs.io/es/latest/leccion3/operadores_relacionales.html
+
+- Operadores lógicos. (s.f.). Recuperado 7 noviembre, 2019, de https://entrenamiento-python-basico.readthedocs.io/es/latest/leccion4/operadores_logicos.html
+
+
+
 
 
 
