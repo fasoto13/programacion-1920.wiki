@@ -4,7 +4,7 @@
 
 - nextLine(): Lee toda la línea (para de leer en el salto de línea).
 
--Ejemplo: 
+- Ejemplo: 
 
 System.out.println("Introduce un saludo");
 
