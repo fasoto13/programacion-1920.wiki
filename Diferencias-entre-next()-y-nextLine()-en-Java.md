@@ -4,7 +4,7 @@
 
 - nextLine(): Lee toda la línea (para de leer en el salto de línea).
 
-- Ejemplo: 
+-Ejemplo: 
 
 System.out.println("Introduce un saludo");
 
@@ -18,5 +18,5 @@ Para solucionar esto hemos de utilizar nextLine(), que leerá todo lo que introd
 
 - Bibliografía: 
 
-- ¿Cúal es la diferencia entre next() y nextLine() en Java? (2015, 13 junio). Recuperado 12 noviembre, 2019, de https://respuestasit.wordpress.com/2015/06/13/cual-es-la-diferencia-entre-next-y-nextline-en-java/
+-¿Cúal es la diferencia entre next() y nextLine() en Java? (2015, 13 junio). Recuperado 12 noviembre, 2019, de https://respuestasit.wordpress.com/2015/06/13/cual-es-la-diferencia-entre-next-y-nextline-en-java/
 
